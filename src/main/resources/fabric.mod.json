@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "advacraft",
+	"version": "${version}",
+	"name": "Advacraft",
+	"description": "A mod that adds extra progression to minecraft.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://sydders.com/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/advacraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "com.sydders.advacraft.Advacraft"
+		],
+		"fabric-datagen": [
+          "com.sydders.advacraft.AdvacraftDataGenerator"
+		],
+		"client": [
+			"com.sydders.advacraft.AdvacraftClient"
+		]
+	},
+	"mixins": [
+		"advacraft.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
