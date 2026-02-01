@@ -1,0 +1,13 @@
+{
+  "item.advacraft.adamantite_ingot": "Adamantite Ingot",
+  "item.advacraft.raw_adamantite": "Raw Adamantite",
+  "item.advacraft.adamantite_sword": "Adamantite Sword",
+
+  "block.advacraft.adamantite_block": "Adamantite Block",
+  "block.advacraft.raw_adamantite_block": "Raw Adamantite Block",
+
+  "itemgroups.advacraft.advacraft_items": "Advacraft Items",
+  "itemgroups.advacraft.advacraft_combat": "Advacraft Combat",
+  "itemgroups.advacraft.advacraft_tools": "Advacraft Tools",
+  "itemgroups.advacraft.advacraft_blocks": "Advacraft Blocks"
+}
