@@ -20,6 +20,8 @@ public class ModTags {
 
     public static class Items {
         public static final TagKey<Item> REPAIRS_ADAMANTITE = createTag("repairs_adamantite");
+        public static final TagKey<Item> REPAIRS_BONE = createTag("repairs_bone");
+
         public static final TagKey<Item> BOWS = createTag("bows");
 
         private static TagKey<Item> createTag(String name) {

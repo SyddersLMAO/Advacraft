@@ -3,6 +3,7 @@ package com.sydders.advacraft.item;
 import com.sydders.advacraft.Advacraft;
 import net.minecraft.item.BowItem;
 import net.minecraft.item.Item;
+import net.minecraft.item.ToolMaterial;
 import net.minecraft.item.equipment.EquipmentType;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -37,8 +38,23 @@ public class ModItems {
     public static final Item ADAMANTITE_BOOTS = register("adamantite_boots",
             settings -> new Item(settings.armor(ModArmorMaterials.ADAMANTITE_ARMOR_MATERIAL, EquipmentType.BOOTS)));
 
-    public static final Item IRON_BOW = register("iron_bow",
+    public static final Item COPPER_UPGRADE_SMITHING_TEMPLATE = register("copper_upgrade_smithing_template", Item::new);
+    public static final Item IRON_UPGRADE_SMITHING_TEMPLATE = register("iron_upgrade_smithing_template", Item::new);
+    public static final Item GOLD_UPGRADE_SMITHING_TEMPLATE = register("gold_upgrade_smithing_template", Item::new);
+    public static final Item DIAMOND_UPGRADE_SMITHING_TEMPLATE = register("diamond_upgrade_smithing_template", Item::new);
+
+    public static final Item COPPER_BOW = register("copper_bow",
             settings -> new BowItem(settings.maxDamage(500)));
+    public static final Item IRON_BOW = register("iron_bow",
+            settings -> new BowItem(settings.maxDamage(1000)));
+    public static final Item GOLD_BOW = register("gold_bow",
+            settings -> new BowItem(settings.maxDamage(1500)));
+    public static final Item DIAMOND_BOW = register("diamond_bow",
+            settings -> new BowItem(settings.maxDamage(2000)));
+
+    public static final Item BONE_SWORD = register("bone_sword",
+            settings -> new Item(settings.sword(ModToolMaterials.BONE_TOOL_MATERIAL, 3, -2.4f)));
+
 
     public static Item register(String name, Function<Item.Settings, Item> function) {
         return Registry.register(Registries.ITEM, Identifier.of(Advacraft.MOD_ID, name),

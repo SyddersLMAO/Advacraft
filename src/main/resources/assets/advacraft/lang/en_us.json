@@ -1,7 +1,29 @@
 {
   "item.advacraft.adamantite_ingot": "Adamantite Ingot",
   "item.advacraft.raw_adamantite": "Raw Adamantite",
+
+  "item.advacraft.copper_upgrade_smithing_template": "Copper Upgrade Template",
+  "item.advacraft.iron_upgrade_smithing_template": "Iron Upgrade Template",
+  "item.advacraft.gold_upgrade_smithing_template": "Gold Upgrade Template",
+  "item.advacraft.diamond_upgrade_smithing_template": "Diamond Upgrade Template",
+
+  "item.advacraft.copper_bow": "Copper Bow",
+  "item.advacraft.iron_bow": "Iron Bow",
+  "item.advacraft.gold_bow": "Gold Bow",
+  "item.advacraft.diamond_bow": "Diamond Bow",
+
   "item.advacraft.adamantite_sword": "Adamantite Sword",
+  "item.advacraft.adamantite_axe": "Adamantite Axe",
+  "item.advacraft.adamantite_pickaxe": "Adamantite Pickaxe",
+  "item.advacraft.adamantite_shovel": "Adamantite Shovel",
+  "item.advacraft.adamantite_hoe": "Adamantite Hoe",
+
+  "item.advacraft.adamantite_helmet": "Adamantite Helmet",
+  "item.advacraft.adamantite_chestplate": "Adamantite Chestplate",
+  "item.advacraft.adamantite_leggings": "Adamantite Leggings",
+  "item.advacraft.adamantite_boots": "Adamantite Boots",
+
+  "item.advacraft.bone_sword": "Bone Sword",
 
   "block.advacraft.adamantite_block": "Adamantite Block",
   "block.advacraft.raw_adamantite_block": "Raw Adamantite Block",

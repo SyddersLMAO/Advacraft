@@ -19,6 +19,10 @@ public class ModItemGroups {
                     .entries((displayContext, entries) -> {
                         entries.add(ModItems.RAW_ADAMANTITE);
                         entries.add(ModItems.ADAMANTITE_INGOT);
+                        entries.add(ModItems.COPPER_UPGRADE_SMITHING_TEMPLATE);
+                        entries.add(ModItems.IRON_UPGRADE_SMITHING_TEMPLATE);
+                        entries.add(ModItems.GOLD_UPGRADE_SMITHING_TEMPLATE);
+                        entries.add(ModItems.DIAMOND_UPGRADE_SMITHING_TEMPLATE);
                     }).build());
 
     public static final ItemGroup ADVACRAFT_BLOCKS_GROUP = Registry.register(Registries.ITEM_GROUP,
@@ -35,7 +39,11 @@ public class ModItemGroups {
             FabricItemGroup.builder().icon(() -> new ItemStack(ModItems.ADAMANTITE_SWORD))
                     .displayName(Text.translatable("itemgroups.advacraft.advacraft_combat"))
                     .entries((displayContext, entries) -> {
+                        entries.add(ModItems.COPPER_BOW);
                         entries.add(ModItems.IRON_BOW);
+                        entries.add(ModItems.GOLD_BOW);
+                        entries.add(ModItems.DIAMOND_BOW);
+
                         entries.add(ModItems.ADAMANTITE_SWORD);
                         entries.add(ModItems.ADAMANTITE_AXE);
                         entries.add(ModItems.ADAMANTITE_HELMET);

@@ -4,6 +4,7 @@ import com.sydders.advacraft.item.ModItems;
 import com.sydders.advacraft.util.ModTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
+import net.minecraft.item.Items;
 import net.minecraft.registry.RegistryWrapper;
 import net.minecraft.registry.tag.ItemTags;
 
@@ -19,6 +20,9 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
     protected void configure(RegistryWrapper.WrapperLookup wrapperLookup) {
         valueLookupBuilder(ModTags.Items.REPAIRS_ADAMANTITE)
                 .add(ModItems.ADAMANTITE_INGOT);
+
+        valueLookupBuilder(ModTags.Items.REPAIRS_BONE)
+                .add(Items.BONE);
 
         valueLookupBuilder(ModTags.Items.BOWS)
                 .add(ModItems.IRON_BOW);

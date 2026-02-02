@@ -22,8 +22,14 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
+        itemModelGenerator.upload(ModItems.COPPER_BOW, Models.BOW);
+        itemModelGenerator.registerBow(ModItems.COPPER_BOW);
         itemModelGenerator.upload(ModItems.IRON_BOW, Models.BOW);
         itemModelGenerator.registerBow(ModItems.IRON_BOW);
+        itemModelGenerator.upload(ModItems.GOLD_BOW, Models.BOW);
+        itemModelGenerator.registerBow(ModItems.GOLD_BOW);
+        itemModelGenerator.upload(ModItems.DIAMOND_BOW, Models.BOW);
+        itemModelGenerator.registerBow(ModItems.DIAMOND_BOW);
 
         itemModelGenerator.register(ModItems.ADAMANTITE_INGOT, Models.GENERATED);
         itemModelGenerator.register(ModItems.RAW_ADAMANTITE, Models.GENERATED);
@@ -39,5 +45,11 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.registerArmor(ModItems.ADAMANTITE_LEGGINGS, ModArmorMaterials.ADAMANTITE_KEY, ItemModelGenerator.LEGGINGS_TRIM_ID_PREFIX, false);
         itemModelGenerator.registerArmor(ModItems.ADAMANTITE_BOOTS, ModArmorMaterials.ADAMANTITE_KEY, ItemModelGenerator.BOOTS_TRIM_ID_PREFIX, false);
 
+        itemModelGenerator.register(ModItems.COPPER_UPGRADE_SMITHING_TEMPLATE, Models.GENERATED);
+        itemModelGenerator.register(ModItems.IRON_UPGRADE_SMITHING_TEMPLATE, Models.GENERATED);
+        itemModelGenerator.register(ModItems.GOLD_UPGRADE_SMITHING_TEMPLATE, Models.GENERATED);
+        itemModelGenerator.register(ModItems.DIAMOND_UPGRADE_SMITHING_TEMPLATE, Models.GENERATED);
+
+        itemModelGenerator.register(ModItems.BONE_SWORD, Models.HANDHELD);
     }
 }
